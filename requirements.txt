@@ -1,0 +1,5 @@
+fastapi>=0.100
+httpx>=0.24
+pydantic>=2
+pytest>=7
+uvicorn>=0.22
